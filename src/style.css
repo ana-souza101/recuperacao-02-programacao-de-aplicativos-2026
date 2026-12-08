@@ -110,3 +110,54 @@ h2 { margin: 0 0 1rem; font-size: 1.35rem; }
 @media (max-width: 400px) {
     .campos { grid-template-columns: 1fr; }
 }
+
+#lista-visitas {
+    display: grid;
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#lista-visitas li {
+    padding: 1rem 1.2rem;
+    border: 1px solid #d5e2dd;
+    border-left: 4px solid #317a74;
+    border-radius: .85rem;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.area {
+    display: inline-block;
+    padding: .18rem .6rem;
+    border-radius: 1rem;
+    background: #e1f3eb;
+    color: #16533f;
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+#lista-visitas h3 {
+    margin: .45rem 0 .15rem;
+    font-size: 1.18rem;
+}
+
+#lista-visitas p {
+    margin: .35rem 0 0;
+}
+
+.observacoes {
+    color: #46635b;
+    font-size: .9rem;
+}
+
+#lista-visitas button{
+    background-color: rgb(243, 153, 153);
+    padding: 6px;
+    border-radius: 8px;
+    border-color: rgba(255, 0, 0, 0.445);
+    color: rgb(204, 25, 25);
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
