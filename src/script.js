@@ -42,8 +42,8 @@ function mostrarVisitas(){
             <span class="area">${visita.area}</span>
             <h3>${visita.empresa}</h3>
             <p>${visita.cidade} - ${dataFormatada} ás ${visita.horario}</p>
-            <p>${visita.vagas} - ${visita.turma}</p>
-            <p>${visita.responsavel}</p>
+            <p>${visita.vagas} vagas - Turma: ${visita.turma}</p>
+            <p>Professor(a): ${visita.responsavel}</p>
             <p>${visita.observacoes}</p>
             <br>
             <div class="acoes-card">
